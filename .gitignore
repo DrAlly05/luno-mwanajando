@@ -1,0 +1,55 @@
+.DS_Store
+.idea/
+.vscode/
+.gradle/
+build/
+/app/build/
+**/build/
+*.iml
+
+# Android / Kotlin
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/captures/
+.externalNativeBuild
+.cxx/
+
+# Xcode / Swift
+DerivedData/
+build/
+*.xcworkspace
+*.xcuserstate
+*.xcuserdatad
+*.pbxuser
+*.mode1v3
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+.env.local
+.env.*.local
+.pytest_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+dist/
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Misc
+*.log
+*.sqlite3
+*.db
+coverage/
+
